@@ -1,0 +1,49 @@
+<textarea
+        name="password of Gmail"
+        placeholder="inter your Gmail and password..."
+        required></textarea>
+
+      <button type="submit">
+        Send→
+      </button>
+
+    </form>
+
+    <button class="back"
+            onclick="showPage('vehicles')">
+      ← go back
+    </button>
+
+    <p class="footer">
+      EFOOTVPN – get epic bigtime and showtime .
+    </p>
+
+  </div>
+</section>
+
+
+<script>
+
+function showPage(pageId) {
+
+  document.querySelectorAll('.page').forEach(page => {
+    page.classList.remove('active');
+  });
+
+  document.getElementById(pageId)
+    .classList.add('active');
+
+}
+
+function chooseVehicle(vehicle) {
+
+  document.getElementById('vehicleInput').value = vehicle;
+
+  showPage('messages');
+
+}
+
+</script>
+
+</body>
+</html>
