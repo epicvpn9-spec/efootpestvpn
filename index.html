@@ -1,81 +1,196 @@
+<div class="feature">
+      <div class="feature-icon">🤝</div>
+      <div>
+        <strong>PERSONAL SERVICE</strong>
+        <small>Discuss your order with us</small>
+      </div>
+    </div>
 
-<!-- MESSAGE PAGE -->
-<section class="page" id="messages">
+  </div>
+</div>
+
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+
   <div class="container">
 
-    <div class="logo">EFOOTVPN</div>
+    <div class="heading">
+      <small>OUR COLLECTION</small>
+      <h2>Explore Our Products</h2>
+      <p>Choose the gaming currency you need.</p>
+    </div>
 
-    <h2>Fariimahaaga</h2>
+    <div class="products">
 
-    <p class="subtitle">
-      get epic bigtime and showtime .
-    </p>
+      <article class="product">
 
-    <form
-      action="https://formspree.io/f/xnpjnnqg"
-      method="POST">
+        <div class="product-art">🪙</div>
 
-      <input
-        type="hidden"
-        name="Nooca gaadhiga"
-        id="vehicleInput">
+        <div class="tag">GAMING CURRENCY</div>
 
-      <label>Gmail Address</label>
+        <h3>SHAX COINS</h3>
 
-      <input
-        type="email"
-        name="Gmail Address"
-        placeholder="inter your Gmail..."
-        required>
+        <p>
+          Order your preferred SHAX COINS package.
+          Select your amount and contact our team
+          to discuss your order.
+        </p>
 
-      <label>Message</label>
+        <button onclick="chooseProduct('SHAX COINS')">
+          ORDER SHAX COINS →
+        </button>
 
-      <textarea
-        name="Message"
-        placeholder="inter your message..."
-        required></textarea>
+      </article>
 
-      <button type="submit">
-        Send →
-      </button>
 
-    </form>
+      <article class="product">
 
-    <button class="back"
-            onclick="showPage('vehicles')">
-      ← go back
-    </button>
+        <div class="product-art pubg-art">🎮</div>
 
-    <p class="footer">
-      EFOOTVPN – get epic bigtime and showtime .
-    </p>
+        <div class="tag">PUBG MOBILE</div>
+
+        <h3>PUBG UC</h3>
+
+        <p>
+          Get started with your PUBG UC order.
+          Choose your desired amount and send
+          your request directly to our team.
+        </p>
+
+        <button onclick="chooseProduct('PUBG UC')">
+          ORDER PUBG UC →
+        </button>
+
+      </article>
+
+    </div>
 
   </div>
 </section>
 
 
-<script>
+<!-- ORDER -->
+<section class="order-section" id="order">
 
-function showPage(pageId) {
+  <div class="container">
 
-  document.querySelectorAll('.page').forEach(page => {
-    page.classList.remove('active');
-  });
+    <div class="order-card">
 
-  document.getElementById(pageId)
-    .classList.add('active');
+      <div class="order-heading">
+        <h2>PLACE YOUR ORDER</h2>
 
-}
+        <p>
+          Complete the information below.
+          Your order will open directly in WhatsApp.
+        </p>
+      </div>
 
-function chooseVehicle(vehicle) {
+      <form id="orderForm">
 
-  document.getElementById('vehicleInput').value = vehicle;
+        <div class="field">
+          <label for="product">SELECT PRODUCT</label>
 
-  showPage('messages');
+          <select id="product" required>
+            <option value="">Choose a product</option>
+            <option value="SHAX COINS">SHAX COINS</option>
+            <option value="PUBG UC">PUBG UC</option>
+          </select>
+        </div>
 
-}
+        <div class="field">
+          <label for="amount">PACKAGE / AMOUNT</label>
 
-</script>
+          <input
+            type="text"
+            id="amount"
+            placeholder="Example: 1000 Coins or 325 UC"
+            maxlength="80"
+            required>
+        </div>
 
-</body>
-</html>
+        <div class="field">
+          <label for="name">YOUR NAME</label>
+
+          <input
+            type="text"
+            id="name"
+            placeholder="Enter your full name"
+            maxlength="80"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="player">PLAYER ID</label>
+
+          <input
+            type="text"
+            id="player"
+            placeholder="Enter your Player ID"
+            maxlength="100"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="phone">YOUR PHONE NUMBER</label>
+
+          <input
+            type="tel"
+            id="phone"
+            placeholder="Enter your phone number"
+            maxlength="25"
+            required>
+        </div>
+
+        <div class="field">
+          <label for="message">
+            ADDITIONAL MESSAGE (OPTIONAL)
+          </label>
+
+          <textarea
+            id="message"
+            placeholder="Write any additional information..."
+            maxlength="1000"></textarea>
+        </div>
+
+        <button type="submit" class="order-submit">
+          WHATSAPP YOUR ORDER →
+        </button>
+
+      </form>
+
+      <p class="notice">
+        This is an order request only. No online payment
+        is collected on this website. Final price and
+        order details will be discussed on WhatsApp.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+  <div class="container">
+
+    <div class="footer-logo">
+      EFOOT<span>VPN</span>
+    </div>
+
+    <p>
+      YOUR GAMING STORE.<br>
+      SHAX COINS | PUBG UC
+    </p>
+
+    <div class="footer-line"></div>
+
+    <small>
+      © 2026 EFOOTVPN STORE. All rights reserved.
+    </small>
+
+  </div>
+
+</footer>
